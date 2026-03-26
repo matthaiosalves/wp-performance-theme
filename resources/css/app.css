@@ -1,0 +1,74 @@
+/* Performance Pro Theme - Main Styles */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Base Styles */
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  
+  body {
+    @apply bg-white text-gray-900;
+  }
+  
+  /* Ensure blocks don't have unwanted margins */
+  .wp-block {
+    @apply max-w-none;
+  }
+}
+
+/* Custom Component Styles */
+@layer components {
+  .container {
+    @apply max-w-7xl;
+  }
+  
+  /* Custom button variants */
+  .btn {
+    @apply inline-block px-6 py-3 font-semibold rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-900;
+  }
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  /* Custom animations */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* WordPress Core Block Overrides */
+.alignwide {
+  @apply max-w-screen-xl mx-auto;
+}
+
+.alignfull {
+  @apply w-full max-w-none;
+}
+
+/* Editor Styles - Make editor match frontend */
+.editor-styles-wrapper {
+  @apply bg-white;
+}

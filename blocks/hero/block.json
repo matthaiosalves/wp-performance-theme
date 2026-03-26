@@ -1,0 +1,25 @@
+{
+  "name": "acf/hero",
+  "title": "Hero Section",
+  "description": "A customizable hero section with title, text, and optional background image",
+  "category": "layout",
+  "icon": "cover-image",
+  "keywords": ["hero", "banner", "header", "intro"],
+  "mode": "preview",
+  "supports": {
+    "align": ["wide", "full"],
+    "mode": false,
+    "jsx": false,
+    "anchor": true
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "title": "Welcome to Our Amazing Site",
+        "text": "Discover innovative solutions that will transform your business.",
+        "button_text": "Learn More"
+      }
+    }
+  }
+}

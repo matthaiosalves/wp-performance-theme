@@ -1,0 +1,11 @@
+/* Hero block specific styles */
+
+.block-hero {
+  /* Block-specific custom styles go here */
+  /* Most styling should use Tailwind utility classes in render.php */
+}
+
+/* Additional custom animations or effects */
+.hero-block .container {
+  /* Custom container adjustments if needed */
+}
